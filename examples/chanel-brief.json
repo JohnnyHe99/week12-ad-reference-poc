@@ -1,0 +1,26 @@
+{
+  "brief": {
+    "category": "색조 화장품 광고",
+    "product": "가상 브랜드의 립스틱",
+    "style": "정제된 패션 에디토리얼",
+    "objective": "인물의 사용 동작 안에서 제품을 자연스럽게 보여 준다.",
+    "target_duration_s": 30
+  },
+  "reference": {
+    "title": "ROUGE COCO by Jean-Baptiste Mondino with Vanessa Paradis",
+    "publisher": "CHANEL",
+    "url": "https://www.youtube.com/watch?v=AIyVIdqaLKc",
+    "duration_s": 32.061,
+    "evidence": {
+      "basis": "2026-11-19 CHANEL 공식 유튜브 플레이어에서 러닝타임과 00:10 프레임을 확인한 기록",
+      "timecode_status": "observed",
+      "time_s": 10,
+      "shot": "거울 앞 인물의 측면 근접 숏. 손에 든 립스틱이 윗입술에 닿는 순간.",
+      "visual_details": [
+        "인물의 옆얼굴, 손, 립스틱을 한 화면에 담았다.",
+        "밝은 커튼과 옅은 색 자수 의상 앞에서 짙은 케이스와 금색 부분이 또렷하게 보인다."
+      ],
+      "why_it_works": "자연스러운 사용 동작 한 번으로 제품의 외형과 사용 방법을 함께 보여 준다."
+    }
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "execution": {
+    "mode": "local_rule_based_subprocesses",
+    "completed_roles": [
+      "reference",
+      "treatment",
+      "qa"
+    ]
+  },
+  "reference_analysis": {
+    "title": "ROUGE COCO by Jean-Baptiste Mondino with Vanessa Paradis",
+    "publisher": "CHANEL",
+    "watch_url": "https://www.youtube.com/watch?v=AIyVIdqaLKc",
+    "duration_s": 32.061,
+    "timecode_status": "observed",
+    "evidence_basis": "2026-11-19 CHANEL 공식 유튜브 플레이어에서 러닝타임과 00:10 프레임을 확인한 기록",
+    "observed_shot": "거울 앞 인물의 측면 근접 숏. 손에 든 립스틱이 윗입술에 닿는 순간.",
+    "visual_details": [
+      "인물의 옆얼굴, 손, 립스틱을 한 화면에 담았다.",
+      "밝은 커튼과 옅은 색 자수 의상 앞에서 짙은 케이스와 금색 부분이 또렷하게 보인다."
+    ],
+    "why_it_works": "자연스러운 사용 동작 한 번으로 제품의 외형과 사용 방법을 함께 보여 준다.",
+    "time_s": 10,
+    "anchor_url": "https://www.youtube.com/watch?v=AIyVIdqaLKc&t=10s"
+  },
+  "treatment": {
+    "brief": {
+      "category": "색조 화장품 광고",
+      "product": "가상 브랜드의 립스틱",
+      "style": "정제된 패션 에디토리얼",
+      "objective": "인물의 사용 동작 안에서 제품을 자연스럽게 보여 준다.",
+      "target_duration_s": 30
+    },
+    "target_aspect_ratio": "9:16",
+    "reference_anchor": "https://www.youtube.com/watch?v=AIyVIdqaLKc&t=10s",
+    "image_observation": "거울 앞 인물의 측면 근접 숏. 손에 든 립스틱이 윗입술에 닿는 순간.",
+    "creative_application": "제품이 사용되는 순간에 인물의 동작과 제품 외형을 한 프레임에 읽히게 한다.",
+    "original_choices": "사선 구도와 무광 트레이, 깔끔한 색 대비를 사용한다.",
+    "shots": [
+      {
+        "start_s": 0,
+        "end_s": 6.0,
+        "purpose": "도입",
+        "direction": "손이 매트한 트레이 위로 들어온다. 인물의 준비 동작과 공간의 톤을 보여 준다."
+      },
+      {
+        "start_s": 6.0,
+        "end_s": 14.1,
+        "purpose": "제품 사용",
+        "direction": "‘가상 브랜드의 립스틱’ 사용 동작과 제품 외형이 동시에 보이는 사선 근접 숏. 손과 제품이 겹치지 않는 위치를 찾는다."
+      },
+      {
+        "start_s": 14.1,
+        "end_s": 23.1,
+        "purpose": "사용 후",
+        "direction": "인물의 표정과 결과를 가까이 보여 준다. 한 컷 더 유지해 색과 질감을 볼 시간을 준다."
+      },
+      {
+        "start_s": 23.1,
+        "end_s": 30,
+        "purpose": "제품 컷",
+        "direction": "제품을 트레이 위에 두고 상표와 자막이 읽히는 구도를 잡는다."
+      }
+    ]
+  },
+  "qa": {
+    "status": "pass",
+    "checks": {
+      "source_link_carried_through": true,
+      "timecode_handled": true,
+      "continuous_storyboard": true,
+      "planned_vertical_format": true
+    },
+    "evidence_scope": "제공된 원본 재생 확인 기록과 기획안 JSON의 일관성을 점검했다.",
+    "production_checks_pending": [
+      "실제 촬영이나 합성 결과의 구도·제품 가독성",
+      "최종 편집본의 프레임, 음성, 자막, 재생 검수"
+    ]
+  }
+}
