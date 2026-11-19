@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="640" viewBox="0 0 960 640">
+<title>04 · 30초 타임라인</title>
+<rect width="960" height="640" fill="#f5f1eb"/>
+<text id="layer-0" aria-label="Header / Chapter number" x="56" y="66" font-family="Georgia, Times New Roman, serif" font-size="42" font-weight="normal" fill="#8d2f52">04</text>
+<text id="layer-1" aria-label="Header / Title" x="127" y="77" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="39" font-weight="normal" fill="#211c22">30초 타임라인</text>
+<text id="layer-2" aria-label="Header / Subtitle" x="128" y="116" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="16" font-weight="normal" fill="#61565e">9:16 신규 촬영안 · 0초부터 30초까지 빈 구간 없이 연결</text>
+<rect id="layer-3" aria-label="Header rule" x="56" y="139" width="848" height="1" fill="#c9b9bf"/>
+<rect id="layer-4" aria-label="Footer rule" x="56" y="584" width="848" height="1" fill="#c9b9bf"/>
+<text id="layer-5" aria-label="Footer / Project phase" x="56" y="615" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="13" font-weight="normal" fill="#61565e">새 촬영의 시각 선택 · 사선 구도와 무광 트레이, 깔끔한 색 대비를 사용한다.</text>
+<rect id="layer-6" aria-label="Timeline / 도입" x="56" y="198" width="170" height="22" fill="#8d2f52"/>
+<text id="layer-7" aria-label="Timeline / Tick 1" x="56" y="182" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#4a333e">0</text>
+<text id="layer-8" aria-label="Timeline / Beat 1" x="60" y="249" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="17" font-weight="normal" fill="#211c22">도입</text>
+<rect id="layer-9" aria-label="Timeline / 제품 사용" x="226" y="198" width="229" height="22" fill="#a94b6d"/>
+<text id="layer-10" aria-label="Timeline / Tick 2" x="226" y="182" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#4a333e">6</text>
+<text id="layer-11" aria-label="Timeline / Beat 2" x="230" y="249" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="17" font-weight="normal" fill="#211c22">제품 사용</text>
+<rect id="layer-12" aria-label="Timeline / 사용 후" x="455" y="198" width="254" height="22" fill="#b96c86"/>
+<text id="layer-13" aria-label="Timeline / Tick 3" x="455" y="182" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#4a333e">14.1</text>
+<text id="layer-14" aria-label="Timeline / Beat 3" x="459" y="249" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="17" font-weight="normal" fill="#211c22">사용 후</text>
+<rect id="layer-15" aria-label="Timeline / 제품 컷" x="709" y="198" width="195" height="22" fill="#d291a5"/>
+<text id="layer-16" aria-label="Timeline / Tick 4" x="709" y="182" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#4a333e">23.1</text>
+<text id="layer-17" aria-label="Timeline / Beat 4" x="713" y="249" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="17" font-weight="normal" fill="#211c22">제품 컷</text>
+<text id="layer-18" aria-label="Timeline / End tick" x="876" y="182" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#4a333e">30s</text>
+<rect id="layer-19" aria-label="Rhythm / Divider 1" x="56" y="277" width="848" height="1" fill="#c9b9bf"/>
+<text id="layer-20" aria-label="Shot 1 / Timing" x="56" y="309" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#8d2f52">0–6 s</text>
+<text id="layer-21" aria-label="Shot 1 / Purpose" x="207" y="312" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="18" font-weight="normal" fill="#211c22">도입</text>
+<text id="layer-22" aria-label="Shot 1 / Direction · 1" x="354" y="307" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="16" font-weight="normal" fill="#61565e">손이 매트한 트레이 위로 들어온다. 인물의 준비 동작과 공간의 톤을 보여</text>
+<text id="layer-23" aria-label="Shot 1 / Direction · 2" x="354" y="330" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="16" font-weight="normal" fill="#61565e">준다.</text>
+<rect id="layer-24" aria-label="Rhythm / Divider 2" x="56" y="349" width="848" height="1" fill="#c9b9bf"/>
+<text id="layer-25" aria-label="Shot 2 / Timing" x="56" y="381" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#8d2f52">6–14.1 s</text>
+<text id="layer-26" aria-label="Shot 2 / Purpose" x="207" y="384" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="18" font-weight="normal" fill="#211c22">제품 사용</text>
+<text id="layer-27" aria-label="Shot 2 / Direction · 1" x="354" y="379" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="16" font-weight="normal" fill="#61565e">가상 립스틱 사용 동작과 제품 외형이 동시에 보이는 사선 근접 숏. 손과</text>
+<text id="layer-28" aria-label="Shot 2 / Direction · 2" x="354" y="402" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="16" font-weight="normal" fill="#61565e">제품이 겹치지 않는 위치를 찾는다.</text>
+<rect id="layer-29" aria-label="Rhythm / Divider 3" x="56" y="421" width="848" height="1" fill="#c9b9bf"/>
+<text id="layer-30" aria-label="Shot 3 / Timing" x="56" y="453" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#8d2f52">14.1–23.1 s</text>
+<text id="layer-31" aria-label="Shot 3 / Purpose" x="207" y="456" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="18" font-weight="normal" fill="#211c22">사용 후</text>
+<text id="layer-32" aria-label="Shot 3 / Direction · 1" x="354" y="451" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="16" font-weight="normal" fill="#61565e">인물의 표정과 결과를 가까이 보여 준다. 한 컷 더 유지해 색과 질감을 볼</text>
+<text id="layer-33" aria-label="Shot 3 / Direction · 2" x="354" y="474" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="16" font-weight="normal" fill="#61565e">시간을 준다.</text>
+<rect id="layer-34" aria-label="Rhythm / Divider 4" x="56" y="493" width="848" height="1" fill="#c9b9bf"/>
+<text id="layer-35" aria-label="Shot 4 / Timing" x="56" y="525" font-family="Arial, sans-serif" font-size="18" font-weight="bold" fill="#8d2f52">23.1–30 s</text>
+<text id="layer-36" aria-label="Shot 4 / Purpose" x="207" y="528" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="18" font-weight="normal" fill="#211c22">제품 컷</text>
+<text id="layer-37" aria-label="Shot 4 / Direction · 1" x="354" y="523" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="16" font-weight="normal" fill="#61565e">제품을 트레이 위에 두고 상표와 자막이 읽히는 구도를 잡는다.</text>
+</svg>

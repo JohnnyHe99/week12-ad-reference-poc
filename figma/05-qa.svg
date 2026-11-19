@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="640" viewBox="0 0 960 640">
+<title>05 · 검수와 개인 역할</title>
+<rect width="960" height="640" fill="#f5f1eb"/>
+<text id="layer-0" aria-label="Header / Chapter number" x="56" y="66" font-family="Georgia, Times New Roman, serif" font-size="42" font-weight="normal" fill="#8d2f52">05</text>
+<text id="layer-1" aria-label="Header / Title" x="127" y="77" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="39" font-weight="normal" fill="#211c22">검수와 개인 역할</text>
+<text id="layer-2" aria-label="Header / Subtitle" x="128" y="115" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="16" font-weight="normal" fill="#61565e">PoC 실행 결과 · 솔로 제작 단계</text>
+<rect id="layer-3" aria-label="Header rule" x="56" y="139" width="848" height="1" fill="#c9b9bf"/>
+<rect id="layer-4" aria-label="Footer rule" x="56" y="584" width="848" height="1" fill="#c9b9bf"/>
+<text id="layer-5" aria-label="Footer / Project phase" x="56" y="615" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="13" font-weight="normal" fill="#61565e">PoC는 제공된 원본 관찰 기록과 기획안 JSON의 일관성을 확인했다.</text>
+<rect id="layer-6" aria-label="QA divider" x="481" y="170" width="1" height="233" fill="#c9b9bf"/>
+<text id="layer-7" aria-label="QA / Tests label" x="56" y="186" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="23" font-weight="normal" fill="#211c22">실행으로 확인한 항목</text>
+<text id="layer-8" aria-label="QA / Verdict" x="54" y="240" font-family="Georgia, Times New Roman, serif" font-size="48" font-weight="normal" fill="#8d2f52">PASS</text>
+<rect id="layer-9" aria-label="QA / Passed marker" x="56" y="283" width="7" height="7" fill="#8d2f52"/>
+<text id="layer-10" aria-label="QA / source_link_carried_through" x="74" y="291" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="16" font-weight="normal" fill="#61565e">출처 링크 유지</text>
+<rect id="layer-11" aria-label="QA / Passed marker" x="56" y="311" width="7" height="7" fill="#8d2f52"/>
+<text id="layer-12" aria-label="QA / timecode_handled" x="74" y="319" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="16" font-weight="normal" fill="#61565e">시간 확인 상태 일치</text>
+<rect id="layer-13" aria-label="QA / Passed marker" x="56" y="339" width="7" height="7" fill="#8d2f52"/>
+<text id="layer-14" aria-label="QA / continuous_storyboard" x="74" y="347" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="16" font-weight="normal" fill="#61565e">0–30초 연속 타임라인</text>
+<rect id="layer-15" aria-label="QA / Passed marker" x="56" y="367" width="7" height="7" fill="#8d2f52"/>
+<text id="layer-16" aria-label="QA / planned_vertical_format" x="74" y="375" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="16" font-weight="normal" fill="#61565e">9:16 세로 화면 기획</text>
+<text id="layer-17" aria-label="QA / Pending label" x="514" y="186" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="23" font-weight="normal" fill="#211c22">영상 제작 후 확인할 항목</text>
+<rect id="layer-18" aria-label="QA / Pending marker" x="514" y="215" width="7" height="7" fill="#8d2f52"/>
+<text id="layer-19" aria-label="QA / Pending 1 · 1" x="532" y="224" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="17" font-weight="normal" fill="#211c22">실제 촬영이나 합성 결과의 구도·제품 가독성</text>
+<rect id="layer-20" aria-label="QA / Pending marker" x="514" y="249" width="7" height="7" fill="#8d2f52"/>
+<text id="layer-21" aria-label="QA / Pending 2 · 1" x="532" y="258" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="17" font-weight="normal" fill="#211c22">최종 편집본의 프레임, 음성, 자막, 재생 검수</text>
+<text id="layer-22" aria-label="QA / Technical verification · 1" x="514" y="303" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="16" font-weight="normal" fill="#61565e">FFmpeg/ffprobe로 해상도·코덱·재생 길이를 확인한다.</text>
+<rect id="layer-23" aria-label="Solo responsibilities rule" x="56" y="414" width="848" height="1" fill="#c9b9bf"/>
+<text id="layer-24" aria-label="Roles / Solo production label" x="56" y="462" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="22" font-weight="normal" fill="#211c22">한 사람이 순서대로 맡는 네 단계</text>
+<text id="layer-25" aria-label="Roles / Stage number" x="56" y="507" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#8d2f52">01</text>
+<text id="layer-26" aria-label="Roles / 기획·레퍼런스 확인" x="56" y="534" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="16" font-weight="normal" fill="#211c22">기획·레퍼런스 확인</text>
+<text id="layer-27" aria-label="Roles / Stage number" x="269" y="507" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#8d2f52">02</text>
+<text id="layer-28" aria-label="Roles / 개발·구조 설계" x="269" y="535" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="16" font-weight="normal" fill="#211c22">개발·구조 설계</text>
+<text id="layer-29" aria-label="Roles / Stage number" x="482" y="507" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#8d2f52">03</text>
+<text id="layer-30" aria-label="Roles / 촬영·편집" x="482" y="535" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="16" font-weight="normal" fill="#211c22">촬영·편집</text>
+<text id="layer-31" aria-label="Roles / Stage number" x="695" y="507" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#8d2f52">04</text>
+<text id="layer-32" aria-label="Roles / 검수·발표" x="695" y="535" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="16" font-weight="normal" fill="#211c22">검수·발표</text>
+</svg>

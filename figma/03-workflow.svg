@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="960" height="640" viewBox="0 0 960 640">
+<title>03 · 에이전트 구조</title>
+<rect width="960" height="640" fill="#f5f1eb"/>
+<text id="layer-0" aria-label="Header / Chapter number" x="56" y="66" font-family="Georgia, Times New Roman, serif" font-size="42" font-weight="normal" fill="#8d2f52">03</text>
+<text id="layer-1" aria-label="Header / Title" x="127" y="77" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="39" font-weight="normal" fill="#211c22">에이전트 구조</text>
+<text id="layer-2" aria-label="Header / Subtitle" x="128" y="115" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="16" font-weight="normal" fill="#61565e">Supervisor와 세 개의 Python 하위 프로세스</text>
+<rect id="layer-3" aria-label="Header rule" x="56" y="139" width="848" height="1" fill="#c9b9bf"/>
+<rect id="layer-4" aria-label="Footer rule" x="56" y="584" width="848" height="1" fill="#c9b9bf"/>
+<text id="layer-5" aria-label="Footer / Project phase" x="56" y="615" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="13" font-weight="normal" fill="#61565e">실행 모드 · 로컬 규칙 기반 하위 프로세스. 검수 판단과 제작 후 확인 항목을 분리한다.</text>
+<rect id="layer-6" aria-label="Supervisor plate" x="56" y="167" width="848" height="110" fill="#e9d7de"/>
+<text id="layer-7" aria-label="Supervisor / Role" x="76" y="212" font-family="Georgia, Times New Roman, serif" font-size="33" font-weight="normal" fill="#8d2f52">Supervisor</text>
+<text id="layer-8" aria-label="Supervisor / Entrypoint" x="76" y="248" font-family="Arial, sans-serif" font-size="15" font-weight="normal" fill="#4a333e">ad_pipeline.py</text>
+<text id="layer-9" aria-label="Supervisor / Input · 1" x="358" y="214" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="21" font-weight="normal" fill="#211c22">브리프와 출처 관찰 기록을 받아 세 작업자를</text>
+<text id="layer-10" aria-label="Supervisor / Input · 2" x="358" y="244" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="21" font-weight="normal" fill="#211c22">순서대로 호출한다.</text>
+<rect id="layer-11" aria-label="Workflow rail" x="74" y="324" width="805" height="1" fill="#c9b9bf"/>
+<rect id="layer-12" aria-label="Worker 1 · Rail marker" x="74" y="318" width="13" height="13" fill="#8d2f52"/>
+<text id="layer-13" aria-label="Worker 1 · Sequence" x="56" y="356" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#8d2f52">01  /  REFERENCE</text>
+<text id="layer-14" aria-label="Worker 1 · Task" x="56" y="394" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="24" font-weight="normal" fill="#211c22">레퍼런스 확인</text>
+<text id="layer-15" aria-label="Worker 1 · Description · 1" x="56" y="431" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="17" font-weight="normal" fill="#61565e">제목, 출처 링크, 재생 길이와</text>
+<text id="layer-16" aria-label="Worker 1 · Description · 2" x="56" y="455" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="17" font-weight="normal" fill="#61565e">확인한 시간 및 장면을 정리한다.</text>
+<text id="layer-17" aria-label="Worker 1 · Output" x="56" y="529" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="15" font-weight="normal" fill="#8d2f52">출력  reference_analysis</text>
+<rect id="layer-18" aria-label="Worker 1 · Divider" x="319" y="361" width="1" height="181" fill="#c9b9bf"/>
+<rect id="layer-19" aria-label="Worker 2 · Rail marker" x="360" y="318" width="13" height="13" fill="#8d2f52"/>
+<text id="layer-20" aria-label="Worker 2 · Sequence" x="342" y="356" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#8d2f52">02  /  TREATMENT</text>
+<text id="layer-21" aria-label="Worker 2 · Task" x="342" y="394" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="24" font-weight="normal" fill="#211c22">숏폼 트리트먼트</text>
+<text id="layer-22" aria-label="Worker 2 · Description · 1" x="342" y="431" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="17" font-weight="normal" fill="#61565e">관찰한 구도를 새 촬영에 적용해</text>
+<text id="layer-23" aria-label="Worker 2 · Description · 2" x="342" y="455" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="17" font-weight="normal" fill="#61565e">9:16의 네 장면을 시간순으로</text>
+<text id="layer-24" aria-label="Worker 2 · Description · 3" x="342" y="479" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="17" font-weight="normal" fill="#61565e">구성한다.</text>
+<text id="layer-25" aria-label="Worker 2 · Output" x="342" y="529" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="15" font-weight="normal" fill="#8d2f52">출력  treatment</text>
+<rect id="layer-26" aria-label="Worker 2 · Divider" x="605" y="361" width="1" height="181" fill="#c9b9bf"/>
+<rect id="layer-27" aria-label="Worker 3 · Rail marker" x="646" y="318" width="13" height="13" fill="#8d2f52"/>
+<text id="layer-28" aria-label="Worker 3 · Sequence" x="628" y="356" font-family="Arial, sans-serif" font-size="14" font-weight="bold" fill="#8d2f52">03  /  QA</text>
+<text id="layer-29" aria-label="Worker 3 · Task" x="628" y="394" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="24" font-weight="normal" fill="#211c22">검수</text>
+<text id="layer-30" aria-label="Worker 3 · Description · 1" x="628" y="431" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="17" font-weight="normal" fill="#61565e">출처·시간 상태, 장면의 연속성,</text>
+<text id="layer-31" aria-label="Worker 3 · Description · 2" x="628" y="455" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="17" font-weight="normal" fill="#61565e">9:16 계획을 확인하고 검수</text>
+<text id="layer-32" aria-label="Worker 3 · Description · 3" x="628" y="479" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="17" font-weight="normal" fill="#61565e">상태를 기록한다.</text>
+<text id="layer-33" aria-label="Worker 3 · Output" x="628" y="529" font-family="AppleGothic, Noto Sans KR, sans-serif" font-size="15" font-weight="normal" fill="#8d2f52">출력  qa</text>
+</svg>
