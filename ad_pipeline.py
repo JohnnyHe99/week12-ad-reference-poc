@@ -5,6 +5,7 @@ import json
 import math
 from pathlib import Path
 import re
+import sqlite3
 import subprocess
 import sys
 from urllib.parse import parse_qs, urlencode, urlsplit, urlunsplit
@@ -176,12 +177,36 @@ def main():
     run = commands.add_parser("run", help="Run the complete supervised workflow")
     run.add_argument("input", type=Path)
     run.add_argument("--output", type=Path)
+    review = commands.add_parser("review", help="Run the LangGraph human review workflow")
+    review.add_argument("--db", type=Path, default=Path(".review.sqlite3"))
+    review.add_argument("--thread", required=True, type=lambda value: text_field(value, "--thread"))
+    review_commands = review.add_subparsers(dest="review_command", required=True)
+    start = review_commands.add_parser("start", help="Generate and evaluate a draft, then pause")
+    start.add_argument("input", type=Path)
+    review_commands.add_parser("status", help="Read the current revision and review state")
+    decide = review_commands.add_parser("decide", help="Record a decision on the displayed revision")
+    decide.add_argument("action", choices=("approve", "revise", "reject"))
+    decide.add_argument("--revision", type=int, required=True)
+    decide.add_argument("--note")
+    decide.add_argument("--shot", type=int)
+    decide.add_argument("--direction")
+    review_commands.add_parser("continue", help="Retry paused worker execution after a failure")
+    review_commands.add_parser("export", help="Print the approved treatment and review history")
     worker = commands.add_parser("worker", help=argparse.SUPPRESS)
     worker.add_argument("role", choices=WORKERS)
     args = parser.parse_args()
     try:
         if args.command == "worker":
             print(json.dumps(WORKERS[args.role](json.load(sys.stdin)), ensure_ascii=False))
+            return 0
+        if args.command == "review":
+            try:
+                from review_workflow import run_review
+            except ModuleNotFoundError as error:
+                if error.name and error.name.startswith("langgraph"):
+                    raise ValueError("Install the review dependencies with pip install -r requirements-review.txt.") from error
+                raise
+            print(json.dumps(run_review(args), ensure_ascii=False, indent=2))
             return 0
         output = supervise(json.loads(args.input.read_text(encoding="utf-8")))
         serialized = json.dumps(output, ensure_ascii=False, indent=2) + "\n"
@@ -190,7 +215,7 @@ def main():
         else:
             print(serialized, end="")
         return 0 if output["qa"]["status"] == "pass" else 1
-    except (ValueError, KeyError, TypeError, OSError, subprocess.TimeoutExpired) as error:
+    except (ValueError, KeyError, TypeError, OSError, sqlite3.Error, subprocess.TimeoutExpired) as error:
         print(error, file=sys.stderr)
         return 1
 
